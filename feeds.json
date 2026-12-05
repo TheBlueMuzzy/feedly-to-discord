@@ -1,0 +1,352 @@
+{
+  "_about": "The feeds that post to Discord. Each channel matches a GitHub secret: maker -> DISCORD_WEBHOOK_MAKER, games -> DISCORD_WEBHOOK_GAMES, science -> DISCORD_WEBHOOK_SCIENCE. Add or remove feeds here; a new feed's old posts are skipped, only new ones post.",
+  "settings": {
+    "max_posts_per_channel_per_run": 15,
+    "summary_characters": 280,
+    "seconds_between_posts": 2
+  },
+  "channels": {
+    "maker": [
+      {
+        "name": "Colossal",
+        "url": "https://www.thisiscolossal.com/feed/"
+      },
+      {
+        "name": "IDEO U Blog",
+        "url": "https://www.ideou.com/blogs/inspiration.atom"
+      },
+      {
+        "name": "Fine Woodworking",
+        "url": "https://www.finewoodworking.com/feed"
+      },
+      {
+        "name": "Lost Art Press",
+        "url": "https://blog.lostartpress.com/feed/"
+      },
+      {
+        "name": "Popular Woodworking",
+        "url": "https://www.popularwoodworking.com/feed/"
+      },
+      {
+        "name": "Core77",
+        "url": "https://www.core77.com/blog/rss.xml"
+      },
+      {
+        "name": "Make:",
+        "url": "https://makezine.com/feed/"
+      },
+      {
+        "name": "Spoon & Tamago",
+        "url": "https://spoon-tamago.com/feed/"
+      },
+      {
+        "name": "The Toy Coach",
+        "url": "https://www.thetoycoach.com/blog?format=rss"
+      },
+      {
+        "name": "Making It in the Toy Industry",
+        "url": "https://rss.buzzsprout.com/798845.rss"
+      },
+      {
+        "name": "Austin Kleon",
+        "url": "https://austinkleon.com/feed/"
+      },
+      {
+        "name": "Muddy Colors",
+        "url": "https://muddycolors.com/feed/"
+      },
+      {
+        "name": "Lines and Colors",
+        "url": "https://linesandcolors.com/feed/"
+      },
+      {
+        "name": "Urban Sketchers",
+        "url": "https://urbansketchers.org/feed/"
+      },
+      {
+        "name": "Paint Here (James Gurney)",
+        "url": "https://jamesgurney.substack.com/feed"
+      },
+      {
+        "name": "Jake's Desk (Jake Parker)",
+        "url": "https://mrjakeparker.substack.com/feed"
+      },
+      {
+        "name": "Artist in Progress (Milena Milak)",
+        "url": "https://milenamilak.substack.com/feed"
+      },
+      {
+        "name": "DrawTogether (Wendy MacNaughton)",
+        "url": "https://club.drawtogether.studio/feed"
+      },
+      {
+        "name": "Incidental Comics (Grant Snider)",
+        "url": "https://incidentalcomics.substack.com/feed"
+      },
+      {
+        "name": "Christine Yoo",
+        "url": "https://cyoo.substack.com/feed"
+      },
+      {
+        "name": "Dean Haspiel",
+        "url": "https://deanhaspiel.substack.com/feed"
+      },
+      {
+        "name": "Zoe Si",
+        "url": "https://zoesi.substack.com/feed"
+      },
+      {
+        "name": "Charlotte Durance",
+        "url": "https://charlottedurance.substack.com/feed"
+      },
+      {
+        "name": "Carson Ellis",
+        "url": "https://carsonellis.substack.com/feed"
+      },
+      {
+        "name": "Lisa Congdon",
+        "url": "https://lisacongdon.substack.com/feed"
+      },
+      {
+        "name": "Animation Obsessive",
+        "url": "https://animationobsessive.substack.com/feed"
+      },
+      {
+        "name": "AOI - Association of Illustrators",
+        "url": "https://theaoi.com/feed/"
+      },
+      {
+        "name": "ArtStation Magazine",
+        "url": "https://magazine.artstation.com/feed/"
+      },
+      {
+        "name": "Booooooom",
+        "url": "https://www.booooooom.com/feed/"
+      },
+      {
+        "name": "It's Nice That",
+        "url": "https://www.itsnicethat.com/articles.rss"
+      },
+      {
+        "name": "Toy World - Friday Blog",
+        "url": "https://toyworldmag.co.uk/blog/feed/"
+      },
+      {
+        "name": "The Toy Book - Features",
+        "url": "https://toybook.com/category/features/feed/"
+      },
+      {
+        "name": "Mojo Nation",
+        "url": "https://www.mojo-nation.com/feed/"
+      },
+      {
+        "name": "Global Toy News",
+        "url": "https://globaltoynews.com/feed/"
+      },
+      {
+        "name": "Art Toy Gama",
+        "url": "https://arttoygama.substack.com/feed"
+      },
+      {
+        "name": "The Strong Museum of Play",
+        "url": "https://www.museumofplay.org/feed/"
+      },
+      {
+        "name": "Toy Tales",
+        "url": "https://toytales.ca/feed/"
+      },
+      {
+        "name": "PuzzleMad",
+        "url": "https://www.puzzlemad.co.uk/feeds/posts/default"
+      },
+      {
+        "name": "ZenPuzzler",
+        "url": "https://www.zenpuzzler.com/feeds/posts/default"
+      },
+      {
+        "name": "Next Piece",
+        "url": "https://nextpiece.co.uk/posts/index.xml"
+      },
+      {
+        "name": "Karakuri Creation Group (EN)",
+        "url": "https://karakuri.gr.jp/en/feed"
+      },
+      {
+        "name": "Karakuri Creation Group (JP)",
+        "url": "https://karakuri.gr.jp/feed"
+      },
+      {
+        "name": "Nippon.com",
+        "url": "https://www.nippon.com/list/feed/rss_en"
+      },
+      {
+        "name": "Tokyo Weekender - Art and Culture",
+        "url": "https://www.tokyoweekender.com/category/art-and-culture/feed/"
+      },
+      {
+        "name": "Kyoto Journal",
+        "url": "https://kyotojournal.org/feed/"
+      },
+      {
+        "name": "Japan House Los Angeles",
+        "url": "https://www.japanhousela.com/feed/"
+      },
+      {
+        "name": "Denimhunters",
+        "url": "https://denimhunters.com/feed/"
+      },
+      {
+        "name": "Ceramics Now",
+        "url": "https://www.ceramicsnow.org/feed/"
+      },
+      {
+        "name": "Mortise & Tenon Magazine",
+        "url": "https://www.mortiseandtenonmag.com/blogs/blog.atom"
+      }
+    ],
+    "games": [
+      {
+        "name": "Penny Arcade",
+        "url": "http://feeds.penny-arcade.com/pa-mainsite/"
+      },
+      {
+        "name": "Game Developer",
+        "url": "https://www.gamedeveloper.com/rss.xml"
+      },
+      {
+        "name": "GMTK newsletter",
+        "url": "https://gmtk.substack.com/feed"
+      },
+      {
+        "name": "itch.io Featured",
+        "url": "https://itch.io/feed/featured.xml"
+      },
+      {
+        "name": "Indie Games Plus",
+        "url": "https://indiegamesplus.com/feed/"
+      },
+      {
+        "name": "Game File",
+        "url": "https://www.gamefile.news/feed"
+      },
+      {
+        "name": "Shut Up & Sit Down",
+        "url": "https://www.shutupandsitdown.com/feed/"
+      },
+      {
+        "name": "Space-Biff!",
+        "url": "https://spacebiff.com/feed/"
+      },
+      {
+        "name": "Tabletop Gaming News",
+        "url": "https://www.tabletopgamingnews.com/feed/"
+      },
+      {
+        "name": "MTG Arena Zone - Historic",
+        "url": "https://mtgazone.com/historic/feed/"
+      },
+      {
+        "name": "Hipsters of the Coast",
+        "url": "https://www.hipstersofthecoast.com/feed/"
+      },
+      {
+        "name": "Possibility Storm",
+        "url": "https://www.possibilitystorm.com/feed/"
+      },
+      {
+        "name": "Magic Spoiler",
+        "url": "https://www.magicspoiler.com/feed/"
+      }
+    ],
+    "science": [
+      {
+        "name": "xkcd",
+        "url": "https://xkcd.com/atom.xml"
+      },
+      {
+        "name": "Popular Science - Space",
+        "url": "https://www.popsci.com/category/space/feed/"
+      },
+      {
+        "name": "Popular Science - Science",
+        "url": "https://www.popsci.com/category/science/feed/"
+      },
+      {
+        "name": "Popular Science - Engineering",
+        "url": "https://www.popsci.com/category/engineering/feed/"
+      },
+      {
+        "name": "Claude Code releases",
+        "url": "https://github.com/anthropics/claude-code/releases.atom"
+      },
+      {
+        "name": "Claude - Articles",
+        "url": "https://claude.com/resources/articles/rss.xml"
+      },
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/atom/entries/"
+      },
+      {
+        "name": "One Useful Thing (Ethan Mollick)",
+        "url": "https://www.oneusefulthing.org/feed"
+      },
+      {
+        "name": "Armin Ronacher",
+        "url": "https://lucumr.pocoo.org/feed.atom"
+      },
+      {
+        "name": "Hacker News 1000+",
+        "url": "https://hnrss.org/newest?points=1000"
+      },
+      {
+        "name": "Quanta Magazine",
+        "url": "https://www.quantamagazine.org/feed/"
+      },
+      {
+        "name": "Ars Technica Science",
+        "url": "https://feeds.arstechnica.com/arstechnica/science"
+      },
+      {
+        "name": "IEEE Spectrum",
+        "url": "https://spectrum.ieee.org/feeds/feed.rss"
+      },
+      {
+        "name": "ScienceDaily - Materials Science",
+        "url": "https://www.sciencedaily.com/rss/matter_energy/materials_science.xml"
+      },
+      {
+        "name": "Astronomy Picture of the Day",
+        "url": "https://apod.com/feed.rss"
+      },
+      {
+        "name": "Practical Engineering",
+        "url": "https://practical.engineering/blog?format=rss"
+      },
+      {
+        "name": "Kottke",
+        "url": "https://feeds.kottke.org/main"
+      },
+      {
+        "name": "The Kid Should See This",
+        "url": "https://thekidshouldseethis.com/feed"
+      },
+      {
+        "name": "Public Domain Review",
+        "url": "https://publicdomainreview.org/rss.xml"
+      },
+      {
+        "name": "SMBC",
+        "url": "https://www.smbc-comics.com/comic/rss"
+      },
+      {
+        "name": "Poorly Drawn Lines",
+        "url": "https://poorlydrawnlines.com/feed/"
+      },
+      {
+        "name": "Atlas Obscura",
+        "url": "https://www.atlasobscura.com/feeds/latest"
+      }
+    ]
+  }
+}
