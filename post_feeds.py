@@ -27,6 +27,7 @@ STATE_FILE = HERE / "state.json"
 SEEN_LIMIT_PER_FEED = 300  # how many article ids to remember per feed
 # Some sites refuse anything that doesn't look like a normal browser.
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+READER_AGENT = "feedly-to-discord/1.0 (personal RSS reader; +https://github.com/TheBlueMuzzy/feedly-to-discord)"
 DRY_RUN = os.environ.get("DRY_RUN") == "1"
 
 
@@ -37,12 +38,22 @@ def load_json(path, default):
 
 
 def fetch_feed(url):
-    """Download one feed. Returns the parsed feed, or None if it failed."""
-    try:
-        response = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=30)
-        response.raise_for_status()
-    except requests.RequestException as error:
-        print(f"  ! could not fetch {url}: {error}")
+    """Download one feed. Returns the parsed feed, or None if it failed.
+
+    Tries a browser-like name first; if the site refuses, tries again as a
+    plain feed reader (some sites, like Substack, block one but not the other).
+    """
+    response = None
+    for agent in (USER_AGENT, READER_AGENT):
+        try:
+            response = requests.get(url, headers={"User-Agent": agent, "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*"}, timeout=30)
+            response.raise_for_status()
+            break
+        except requests.RequestException as error:
+            response = None
+            last_error = error
+    if response is None:
+        print(f"  ! could not fetch {url}: {last_error}")
         return None
     parsed = feedparser.parse(response.content)
     if parsed.bozo and not parsed.entries:
