@@ -84,19 +84,32 @@ def build_message(feed_name, entry, settings):
     image = find_image(entry)
     if image and image.startswith("http"):
         embed["image"] = {"url": image}
-    return {"username": "Feedly", "embeds": [embed]}
+    # allowed_mentions with an empty list: a feed can never ping @everyone,
+    # @here, a role or a person, whatever text it contains.
+    return {"username": "Feedly", "embeds": [embed], "allowed_mentions": {"parse": []}}
 
 
 def post(webhook, message):
-    """Send one message, waiting and retrying if Discord says slow down."""
+    """Send one message, waiting and retrying if Discord says slow down.
+
+    Never prints the webhook or an error that contains it: the run logs of a
+    public repo are public, and the webhook link is what lets anyone post.
+    """
     for _ in range(5):
-        response = requests.post(webhook, json=message, timeout=30)
+        try:
+            response = requests.post(webhook, json=message, timeout=30)
+        except requests.RequestException as error:
+            print(f"  ! could not reach Discord ({type(error).__name__})")
+            return False
         if response.status_code == 429:
-            wait = float(response.json().get("retry_after", 2))
+            try:
+                wait = float(response.json().get("retry_after", 2))
+            except ValueError:
+                wait = 2
             time.sleep(wait + 0.5)
             continue
         if response.status_code >= 400:
-            print(f"  ! Discord refused a post ({response.status_code}): {response.text[:200]}")
+            print(f"  ! Discord refused a post (status {response.status_code})")
         return response.status_code < 400
     return False
 

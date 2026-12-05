@@ -1,24 +1,28 @@
 name: Post new articles to Discord
 
+# Only two ways to start this: the timer, or the owner pressing "Run workflow".
+# There is deliberately NO pull_request trigger, so nobody outside the repo can
+# make it run their code with the Discord secrets.
 on:
   schedule:
     - cron: "7,22,37,52 * * * *"   # about every 15 minutes (off the :00 rush)
-  workflow_dispatch:                # lets you run it by hand from the Actions tab
+  workflow_dispatch:
 
 concurrency:
   group: post-feeds
   cancel-in-progress: false
 
 permissions:
-  contents: write                   # needed to save state.json back to the repo
+  contents: write                   # only to save state.json back to the repo
 
 jobs:
   post:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      # Official GitHub actions, pinned to exact commits so they can't be swapped.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
         with:
           python-version: "3.12"
           cache: pip
