@@ -16,7 +16,9 @@ import os
 import re
 import sys
 import time
+from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import feedparser
 import requests
@@ -29,6 +31,7 @@ SEEN_LIMIT_PER_FEED = 300  # how many article ids to remember per feed
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 READER_AGENT = "feedly-to-discord/1.0 (personal RSS reader; +https://github.com/TheBlueMuzzy/feedly-to-discord)"
 DRY_RUN = os.environ.get("DRY_RUN") == "1"
+LAST_DAY_KEY = "_last_daily_post"  # in state.json: the date of the last daily post
 
 
 def load_json(path, default):
@@ -146,6 +149,17 @@ def main():
     keep = {}  # feed url -> how many article ids to remember
     failures = 0
 
+    # Once a day: GitHub wakes this every hour, but it only posts on the first
+    # wake-up at or after post_hour (local time), and only once per day.
+    now = datetime.now(ZoneInfo(settings["timezone"]))
+    today = now.date().isoformat()
+    if not DRY_RUN and os.environ.get("POST_NOW") != "1":
+        if now.hour < settings["post_hour"] or state.get(LAST_DAY_KEY) == today:
+            print(f"Not posting now ({now:%H:%M} {settings['timezone']}; last posted {state.get(LAST_DAY_KEY)}).")
+            return
+    header = {"username": "Feedly", "allowed_mentions": {"parse": []},
+              "content": f"━━━━━━━━━━━━━━━━━━\n📅 **{now:%A, %B} {now.day}, {now.year}**"}
+
     for channel, feeds in config["channels"].items():
         webhook = os.environ.get(f"DISCORD_WEBHOOK_{channel.upper()}")
         if not webhook and not DRY_RUN:
@@ -171,10 +185,14 @@ def main():
                 if entry_id not in seen:
                     to_post.append((feed["url"], feed["name"], entry))
 
-        # Oldest first, and only a handful per run so a busy hour never floods.
+        # Oldest first, with a ceiling so one huge day can't flood the channel
+        # (anything over the ceiling simply waits for tomorrow).
         to_post.sort(key=lambda item: item[2].get("published_parsed") or item[2].get("updated_parsed") or time.gmtime(0))
-        to_post = to_post[: settings["max_posts_per_channel_per_run"]]
+        to_post = to_post[: settings["max_posts_per_channel_per_day"]]
         print(f"#{channel}: {len(to_post)} new to post")
+        if to_post and not DRY_RUN:  # the day's date header goes first
+            post(webhook, header)
+            time.sleep(settings["seconds_between_posts"])
 
         for feed_url, feed_name, entry in to_post:
             message = build_message(feed_name, entry, settings)
@@ -188,6 +206,7 @@ def main():
                 state[feed_url] = ([article_id(entry)] + state[feed_url])[: keep[feed_url]]
 
     if not DRY_RUN:
+        state[LAST_DAY_KEY] = today
         STATE_FILE.write_text(json.dumps(state, indent=1, ensure_ascii=False), encoding="utf-8")
     print(f"Done. {failures} feed(s) could not be read this run.")
 

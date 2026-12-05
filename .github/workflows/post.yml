@@ -5,11 +5,15 @@ name: Post new articles to Discord
 # make it run their code with the Discord secrets.
 on:
   schedule:
-    - cron: "7,22,37,52 * * * *"   # about every 15 minutes (off the :00 rush)
+    - cron: "7 * * * *"   # wakes hourly; the script posts only once a day, at post_hour in feeds.json
   workflow_dispatch:
     inputs:
       test_post:
         description: "Only post a 'connected' test message in each channel"
+        type: boolean
+        default: false
+      post_now:
+        description: "Post today's batch now, without waiting for the morning time"
         type: boolean
         default: false
 
@@ -38,6 +42,7 @@ jobs:
           DISCORD_WEBHOOK_GAMES: ${{ secrets.DISCORD_WEBHOOK_GAMES }}
           DISCORD_WEBHOOK_SCIENCE: ${{ secrets.DISCORD_WEBHOOK_SCIENCE }}
           TEST_POST: ${{ inputs.test_post && '1' || '0' }}
+          POST_NOW: ${{ inputs.post_now && '1' || '0' }}
         run: python post_feeds.py
       - name: Save what was posted
         run: |

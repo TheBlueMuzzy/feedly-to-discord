@@ -1,7 +1,9 @@
 {
-  "_about": "The feeds that post to Discord. Each channel matches a GitHub secret: maker -> DISCORD_WEBHOOK_MAKER, games -> DISCORD_WEBHOOK_GAMES, science -> DISCORD_WEBHOOK_SCIENCE. Add or remove feeds here; a new feed's old posts are skipped, only new ones post.",
+  "_about": "The feeds that post to Discord, once a day at post_hour (local time in timezone), each channel starting with a date header. Each channel matches a GitHub secret: maker -> DISCORD_WEBHOOK_MAKER, games -> DISCORD_WEBHOOK_GAMES, science -> DISCORD_WEBHOOK_SCIENCE. Add or remove feeds here; a new feed's old posts are skipped. Substack newsletters, ArtStation and Shut Up & Sit Down refuse GitHub's servers, so they stay Feedly-only.",
   "settings": {
-    "max_posts_per_channel_per_run": 15,
+    "timezone": "America/New_York",
+    "post_hour": 9,
+    "max_posts_per_channel_per_day": 100,
     "summary_characters": 280,
     "seconds_between_posts": 2
   },
@@ -64,60 +66,12 @@
         "url": "https://urbansketchers.org/feed/"
       },
       {
-        "name": "Paint Here (James Gurney)",
-        "url": "https://jamesgurney.substack.com/feed"
-      },
-      {
-        "name": "Jake's Desk (Jake Parker)",
-        "url": "https://mrjakeparker.substack.com/feed"
-      },
-      {
-        "name": "Artist in Progress (Milena Milak)",
-        "url": "https://milenamilak.substack.com/feed"
-      },
-      {
         "name": "DrawTogether (Wendy MacNaughton)",
         "url": "https://club.drawtogether.studio/feed"
       },
       {
-        "name": "Incidental Comics (Grant Snider)",
-        "url": "https://incidentalcomics.substack.com/feed"
-      },
-      {
-        "name": "Christine Yoo",
-        "url": "https://cyoo.substack.com/feed"
-      },
-      {
-        "name": "Dean Haspiel",
-        "url": "https://deanhaspiel.substack.com/feed"
-      },
-      {
-        "name": "Zoe Si",
-        "url": "https://zoesi.substack.com/feed"
-      },
-      {
-        "name": "Charlotte Durance",
-        "url": "https://charlottedurance.substack.com/feed"
-      },
-      {
-        "name": "Carson Ellis",
-        "url": "https://carsonellis.substack.com/feed"
-      },
-      {
-        "name": "Lisa Congdon",
-        "url": "https://lisacongdon.substack.com/feed"
-      },
-      {
-        "name": "Animation Obsessive",
-        "url": "https://animationobsessive.substack.com/feed"
-      },
-      {
         "name": "AOI - Association of Illustrators",
         "url": "https://theaoi.com/feed/"
-      },
-      {
-        "name": "ArtStation Magazine",
-        "url": "https://magazine.artstation.com/feed/"
       },
       {
         "name": "Booooooom",
@@ -142,10 +96,6 @@
       {
         "name": "Global Toy News",
         "url": "https://globaltoynews.com/feed/"
-      },
-      {
-        "name": "Art Toy Gama",
-        "url": "https://arttoygama.substack.com/feed"
       },
       {
         "name": "The Strong Museum of Play",
@@ -214,10 +164,6 @@
         "url": "https://www.gamedeveloper.com/rss.xml"
       },
       {
-        "name": "GMTK newsletter",
-        "url": "https://gmtk.substack.com/feed"
-      },
-      {
         "name": "itch.io Featured",
         "url": "https://itch.io/feed/featured.xml"
       },
@@ -228,10 +174,6 @@
       {
         "name": "Game File",
         "url": "https://www.gamefile.news/feed"
-      },
-      {
-        "name": "Shut Up & Sit Down",
-        "url": "https://www.shutupandsitdown.com/feed/"
       },
       {
         "name": "Space-Biff!",
