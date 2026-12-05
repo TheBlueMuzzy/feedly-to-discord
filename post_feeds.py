@@ -114,8 +114,22 @@ def post(webhook, message):
     return False
 
 
+def test_post(config):
+    """Post one 'connected' message per channel, to check each link is right."""
+    for channel in config["channels"]:
+        webhook = os.environ.get(f"DISCORD_WEBHOOK_{channel.upper()}")
+        if not webhook:
+            print(f"#{channel}: secret not set")
+            continue
+        ok = post(webhook, {"username": "Feedly", "allowed_mentions": {"parse": []},
+                            "content": f"✅ Connected. This message should be in **#feedly-{channel}**."})
+        print(f"#{channel}: test {'posted' if ok else 'FAILED'}")
+
+
 def main():
     config = load_json(FEEDS_FILE, None)
+    if os.environ.get("TEST_POST") == "1":
+        return test_post(config)
     settings = config["settings"]
     state = load_json(STATE_FILE, {})
     keep = {}  # feed url -> how many article ids to remember

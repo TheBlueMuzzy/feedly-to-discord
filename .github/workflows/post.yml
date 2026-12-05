@@ -7,6 +7,11 @@ on:
   schedule:
     - cron: "7,22,37,52 * * * *"   # about every 15 minutes (off the :00 rush)
   workflow_dispatch:
+    inputs:
+      test_post:
+        description: "Only post a 'connected' test message in each channel"
+        type: boolean
+        default: false
 
 concurrency:
   group: post-feeds
@@ -32,10 +37,12 @@ jobs:
           DISCORD_WEBHOOK_MAKER: ${{ secrets.DISCORD_WEBHOOK_MAKER }}
           DISCORD_WEBHOOK_GAMES: ${{ secrets.DISCORD_WEBHOOK_GAMES }}
           DISCORD_WEBHOOK_SCIENCE: ${{ secrets.DISCORD_WEBHOOK_SCIENCE }}
+          TEST_POST: ${{ inputs.test_post && '1' || '0' }}
         run: python post_feeds.py
       - name: Save what was posted
         run: |
           git config user.name "feedly-to-discord"
           git config user.email "actions@users.noreply.github.com"
+          [ -f state.json ] || exit 0
           git add state.json
           git diff --cached --quiet || (git commit -m "Update posted articles" && git push)
