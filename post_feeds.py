@@ -158,7 +158,7 @@ def main():
             print(f"Not posting now ({now:%H:%M} {settings['timezone']}; last posted {state.get(LAST_DAY_KEY)}).")
             return
     header = {"username": "Feedly", "allowed_mentions": {"parse": []},
-              "content": f"━━━━━━━━━━━━━━━━━━\n📅 **{now:%A, %B} {now.day}, {now.year}**"}
+              "content": f"**DATE: {now:%A, %B} {now.day}, {now.year}**"}
 
     for channel, feeds in config["channels"].items():
         webhook = os.environ.get(f"DISCORD_WEBHOOK_{channel.upper()}")
