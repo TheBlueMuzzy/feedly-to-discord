@@ -56,6 +56,7 @@
   "https://www.finewoodworking.com/?p=475213"
  ],
  "https://blog.lostartpress.com/feed/": [
+  "https://blog.lostartpress.com/?p=70982",
   "https://blog.lostartpress.com/?p=70950",
   "https://blog.lostartpress.com/?p=70960",
   "https://blog.lostartpress.com/?p=70929",
@@ -108,6 +109,7 @@
   "https://makezine.com/?p=579994"
  ],
  "https://spoon-tamago.com/feed/": [
+  "https://spoon-tamago.com/?p=59130",
   "https://spoon-tamago.com/?p=59117",
   "https://spoon-tamago.com/?p=59099",
   "https://spoon-tamago.com/?p=59088",
@@ -511,6 +513,7 @@
   "https://urbansketchers.org/?p=70512"
  ],
  "https://club.drawtogether.studio/feed": [
+  "https://club.drawtogether.studio/p/put-on-your-joy-eyes",
   "https://club.drawtogether.studio/p/guts-art-book-extravaganza",
   "https://club.drawtogether.studio/p/bothand-a-7-day-gratitude-drawing",
   "https://club.drawtogether.studio/p/some-assembly-required",
@@ -588,6 +591,7 @@
   "https://toyworldmag.co.uk/?p=308002"
  ],
  "https://toybook.com/category/features/feed/": [
+  "https://toybook.com/?p=651814",
   "https://toybook.com/?p=651800",
   "https://toybook.com/?p=651780",
   "https://toybook.com/?p=651771",
@@ -651,6 +655,8 @@
   "https://www.museumofplay.org/?p=31717"
  ],
  "https://toytales.ca/feed/": [
+  "https://toytales.wpengine.com/?p=12940",
+  "https://toytales.ca/?p=62712",
   "https://toytales.ca/?p=62656",
   "https://toytales.ca/?p=62679",
   "https://toytales.ca/?p=62610",
@@ -663,6 +669,7 @@
   "https://toytales.ca/?p=62443"
  ],
  "https://www.puzzlemad.co.uk/feeds/posts/default": [
+  "tag:blogger.com,1999:blog-3341941751324943000.post-4520548773903534235",
   "tag:blogger.com,1999:blog-3341941751324943000.post-2711609956803339994",
   "tag:blogger.com,1999:blog-3341941751324943000.post-4455793690813098490",
   "tag:blogger.com,1999:blog-3341941751324943000.post-2610347168202726691",
@@ -747,6 +754,7 @@
   "https://karakuri.gr.jp/?p=3621"
  ],
  "https://www.nippon.com/list/feed/rss_en": [
+  "https://www.nippon.com/en/articles/-/58014",
   "https://www.nippon.com/en/articles/-/58328",
   "https://www.nippon.com/en/articles/-/58295",
   "https://www.nippon.com/en/articles/-/57890",
@@ -1073,6 +1081,7 @@
   "https://xkcd.com/3330/"
  ],
  "https://www.popsci.com/category/space/feed/": [
+  "https://www.popsci.com/?p=798092",
   "https://www.popsci.com/?p=797978",
   "https://www.popsci.com/?p=797753",
   "https://www.popsci.com/?p=797548",
@@ -1082,6 +1091,9 @@
   "https://www.popsci.com/?p=796447"
  ],
  "https://www.popsci.com/category/science/feed/": [
+  "https://www.popsci.com/?p=798149",
+  "https://www.popsci.com/?p=798011",
+  "https://www.popsci.com/?p=798092",
   "https://www.popsci.com/?p=797932",
   "https://www.popsci.com/?p=798109",
   "https://www.popsci.com/?p=798004",
@@ -1094,6 +1106,7 @@
   "https://www.popsci.com/?p=797803"
  ],
  "https://www.popsci.com/category/engineering/feed/": [
+  "https://www.popsci.com/?p=798149",
   "https://www.popsci.com/?p=797868",
   "https://www.popsci.com/?p=797327",
   "https://www.popsci.com/?p=797343",
@@ -1215,6 +1228,8 @@
   "https://lucumr.pocoo.org/2026/9/5/latent-powers/"
  ],
  "https://hnrss.org/newest?points=1000": [
+  "https://news.ycombinator.com/item?id=50775641",
+  "https://news.ycombinator.com/item?id=50772169",
   "https://news.ycombinator.com/item?id=50755448",
   "https://news.ycombinator.com/item?id=50749139",
   "https://news.ycombinator.com/item?id=50744748",
@@ -1298,6 +1313,8 @@
   "https://spectrum.ieee.org/2d-hbn-qubit"
  ],
  "https://www.sciencedaily.com/rss/matter_energy/materials_science.xml": [
+  "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
+  "https://www.sciencedaily.com/releases/2026/11/261130075038.htm",
   "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
   "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
   "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
@@ -1360,6 +1377,7 @@
   "https://www.sciencedaily.com/releases/2026/10/261013015758.htm"
  ],
  "https://apod.com/feed.rss": [
+  "https://apod.nasa.gov/apod/ap261206.html",
   "https://apod.nasa.gov/apod/ap261205.html",
   "https://apod.nasa.gov/apod/ap261204.html",
   "https://apod.nasa.gov/apod/ap261203.html",
@@ -1615,6 +1633,7 @@
   "https://publicdomainreview.org/blog/2025/09/now-and-then-5"
  ],
  "https://www.smbc-comics.com/comic/rss": [
+  "https://www.smbc-comics.com/comic/ego",
   "https://www.smbc-comics.com/comic/fate",
   "https://www.smbc-comics.com/comic/mona",
   "https://www.smbc-comics.com/comic/clip",
@@ -1691,5 +1710,5 @@
   "https://poorlydrawnlines.com/?p=258465",
   "https://poorlydrawnlines.com/?p=258461"
  ],
- "_last_daily_post": "2026-12-05"
+ "_last_daily_post": "2026-12-06"
 }
