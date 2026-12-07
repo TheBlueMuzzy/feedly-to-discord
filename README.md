@@ -13,3 +13,5 @@ Posts new articles from Muzzy's feeds into three private Discord channels
 - **Try it without posting:** `DRY_RUN=1 python post_feeds.py`
 
 Feedly and Discord don't sync: reading in one doesn't mark it read in the other, and a feed added in Feedly must also be added to `feeds.json`.
+
+© 2026 MuzzyMade. All rights reserved — see [LICENSE](LICENSE).
