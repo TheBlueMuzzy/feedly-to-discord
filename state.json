@@ -1,5 +1,6 @@
 {
  "https://www.thisiscolossal.com/feed/": [
+  "https://www.thisiscolossal.com/?p=480006",
   "https://www.thisiscolossal.com/?p=479987",
   "https://www.thisiscolossal.com/?p=479950",
   "https://www.thisiscolossal.com/?p=479938",
@@ -69,6 +70,7 @@
   "https://blog.lostartpress.com/?p=70846"
  ],
  "https://www.popularwoodworking.com/feed/": [
+  "https://www.popularwoodworking.com/?p=699528",
   "https://www.popularwoodworking.com/?p=699515",
   "http://www.popularwoodworking.com/?p=49961",
   "https://www.popularwoodworking.com/?p=699449",
@@ -81,6 +83,8 @@
   "https://www.popularwoodworking.com/?p=699376"
  ],
  "https://www.core77.com/blog/rss.xml": [
+  "00023b88-0000-0000-0000-000000000000",
+  "00023b85-0000-0000-0000-000000000000",
   "00023a77-0000-0000-0000-000000000000",
   "00023aa4-0000-0000-0000-000000000000",
   "00023aa3-0000-0000-0000-000000000000",
@@ -557,6 +561,11 @@
   "https://www.booooooom.com/?p=544803"
  ],
  "https://www.itsnicethat.com/articles.rss": [
+  "https://www.itsnicethat.com/features/in-house-dr-martens-neil-cummings-creative-industry-071226",
+  "https://www.itsnicethat.com/articles/deniz-sabuncu-photography-discover-071226",
+  "https://www.itsnicethat.com/articles/no-ideas-book-ideas-graphic-design-project-071226",
+  "https://www.itsnicethat.com/articles/creative-career-condundrums-if-you-could-jobs-advice-071226",
+  "https://www.itsnicethat.com/features/daniel-reeve-lord-of-the-rings-calligrapher-cartographer-typography-graphic-design-illustration-spotlight-071226",
   "https://www.itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226",
   "https://www.itsnicethat.com/articles/estefan-richter-graphic-design-discover-031226",
   "https://www.itsnicethat.com/articles/alex-webb-walking-blues-publication-photography-project-031226",
@@ -591,6 +600,7 @@
   "https://toyworldmag.co.uk/?p=308002"
  ],
  "https://toybook.com/category/features/feed/": [
+  "https://toybook.com/?p=651823",
   "https://toybook.com/?p=651814",
   "https://toybook.com/?p=651800",
   "https://toybook.com/?p=651780",
@@ -801,6 +811,7 @@
   "https://kyotojournal.org/?p=74045"
  ],
  "https://denimhunters.com/feed/": [
+  "https://denimhunters.com/?p=134577",
   "https://denimhunters.com/?p=134714",
   "https://denimhunters.com/?p=134332",
   "https://denimhunters.com/?p=134451",
@@ -813,6 +824,7 @@
   "https://denimhunters.com/?p=131702"
  ],
  "https://www.ceramicsnow.org/feed/": [
+  "https://www.ceramicsnow.org/?p=48111",
   "https://www.ceramicsnow.org/?p=48085",
   "https://www.ceramicsnow.org/?p=48027",
   "https://www.ceramicsnow.org/?p=48015",
@@ -862,6 +874,7 @@
   "https://www.mortiseandtenonmag.com/blogs/blog/podcast-78-coperthwaite-on-work-bread-labor"
  ],
  "http://feeds.penny-arcade.com/pa-mainsite/": [
+  "https://www.penny-arcade.com/comic/2026/12/07/dice-dice-baby",
   "https://www.penny-arcade.com/news/post/2026/12/04/joltron",
   "https://www.penny-arcade.com/comic/2026/12/04/joltron",
   "https://www.penny-arcade.com/news/post/2026/12/02/the-sacred-timeline",
@@ -948,6 +961,7 @@
   "https://forwardinstinct.itch.io/keepsake-county"
  ],
  "https://indiegamesplus.com/feed/": [
+  "https://indiegamesplus.com/?p=53877",
   "https://indiegamesplus.com/?p=53852",
   "https://indiegamesplus.com/?p=53700",
   "https://indiegamesplus.com/?p=53814",
@@ -1060,6 +1074,7 @@
   "https://www.hipstersofthecoast.com/?p=111650"
  ],
  "https://www.possibilitystorm.com/feed/": [
+  "https://www.possibilitystorm.com/?p=4475",
   "https://www.possibilitystorm.com/?p=4461",
   "https://www.possibilitystorm.com/?p=4453",
   "https://www.possibilitystorm.com/?p=4440",
@@ -1106,6 +1121,7 @@
   "https://www.popsci.com/?p=797803"
  ],
  "https://www.popsci.com/category/engineering/feed/": [
+  "https://www.popsci.com/?p=798015",
   "https://www.popsci.com/?p=798149",
   "https://www.popsci.com/?p=797868",
   "https://www.popsci.com/?p=797327",
@@ -1228,6 +1244,8 @@
   "https://lucumr.pocoo.org/2026/9/5/latent-powers/"
  ],
  "https://hnrss.org/newest?points=1000": [
+  "https://news.ycombinator.com/item?id=50783703",
+  "https://news.ycombinator.com/item?id=50762585",
   "https://news.ycombinator.com/item?id=50775641",
   "https://news.ycombinator.com/item?id=50772169",
   "https://news.ycombinator.com/item?id=50755448",
@@ -1313,6 +1331,8 @@
   "https://spectrum.ieee.org/2d-hbn-qubit"
  ],
  "https://www.sciencedaily.com/rss/matter_energy/materials_science.xml": [
+  "https://www.sciencedaily.com/releases/2026/12/261202080928.htm",
+  "https://www.sciencedaily.com/releases/2026/12/261201200727.htm",
   "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
   "https://www.sciencedaily.com/releases/2026/11/261130075038.htm",
   "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
@@ -1377,6 +1397,7 @@
   "https://www.sciencedaily.com/releases/2026/10/261013015758.htm"
  ],
  "https://apod.com/feed.rss": [
+  "https://apod.nasa.gov/apod/ap261207.html",
   "https://apod.nasa.gov/apod/ap261206.html",
   "https://apod.nasa.gov/apod/ap261205.html",
   "https://apod.nasa.gov/apod/ap261204.html",
@@ -1656,6 +1677,7 @@
   "https://www.smbc-comics.com/comic/cats-2"
  ],
  "https://www.atlasobscura.com/feeds/latest": [
+  "https://www.atlasobscura.com/places/monument-to-the-capa-de-honras",
   "https://www.atlasobscura.com/articles/the-top-10-new-place-pages-of-2026",
   "https://www.atlasobscura.com/places/crypt-of-st-sophrony",
   "https://www.atlasobscura.com/places/son-long-pagoda",
@@ -1710,5 +1732,5 @@
   "https://poorlydrawnlines.com/?p=258465",
   "https://poorlydrawnlines.com/?p=258461"
  ],
- "_last_daily_post": "2026-12-06"
+ "_last_daily_post": "2026-12-07"
 }
