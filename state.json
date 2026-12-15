@@ -1,5 +1,6 @@
 {
  "https://www.thisiscolossal.com/feed/": [
+  "https://www.thisiscolossal.com/?p=480243",
   "https://www.thisiscolossal.com/?p=480224",
   "https://www.thisiscolossal.com/?p=480196",
   "https://www.thisiscolossal.com/?p=480182",
@@ -59,6 +60,7 @@
   "https://www.ideou.com/blogs/inspiration/how-to-invest-in-ai-for-your-business"
  ],
  "https://www.finewoodworking.com/feed": [
+  "https://www.finewoodworking.com/?p=476532",
   "https://www.finewoodworking.com/?p=476547",
   "https://www.finewoodworking.com/?p=476776",
   "https://www.finewoodworking.com/?p=476176",
@@ -98,6 +100,7 @@
   "https://blog.lostartpress.com/?p=70846"
  ],
  "https://www.popularwoodworking.com/feed/": [
+  "https://www.popularwoodworking.com/?p=699643",
   "https://www.popularwoodworking.com/?p=612310",
   "https://www.popularwoodworking.com/?p=699598",
   "https://www.popularwoodworking.com/?p=699573",
@@ -123,6 +126,8 @@
   "https://www.popularwoodworking.com/?p=699376"
  ],
  "https://www.core77.com/blog/rss.xml": [
+  "00023be0-0000-0000-0000-000000000000",
+  "00023bdf-0000-0000-0000-000000000000",
   "00023bde-0000-0000-0000-000000000000",
   "00023bd6-0000-0000-0000-000000000000",
   "00023b84-0000-0000-0000-000000000000",
@@ -607,6 +612,8 @@
   "https://club.drawtogether.studio/p/look-back-look-forward-look-at-each"
  ],
  "https://theaoi.com/feed/": [
+  "https://theaoi.com/2025/12/09/ten-reasons-to-enter-the-world-illustration-awards-2026-2/",
+  "https://theaoi.com/2026/10/27/aoi-new-directors-2026-2-2/",
   "https://theaoi.com/?p=1122569",
   "https://theaoi.com/?p=1196502",
   "https://theaoi.com/?p=1117575",
@@ -619,6 +626,7 @@
   "https://theaoi.com/2025/09/17/spotlight-interviews-wia2025-winners-2/"
  ],
  "https://www.booooooom.com/feed/": [
+  "https://www.booooooom.com/?p=546367",
   "https://www.booooooom.com/?p=548220",
   "https://www.booooooom.com/?p=550321",
   "https://www.booooooom.com/?p=545877",
@@ -704,6 +712,8 @@
   "https://toybook.com/?p=649436"
  ],
  "https://www.mojo-nation.com/feed/": [
+  "https://www.mojo-nation.com/?p=110596",
+  "https://www.mojo-nation.com/?p=110588",
   "https://www.mojo-nation.com/?p=110566",
   "https://www.mojo-nation.com/?p=110555",
   "https://www.mojo-nation.com/?p=110547",
@@ -731,6 +741,7 @@
   "https://www.mojo-nation.com/?p=110366"
  ],
  "https://globaltoynews.com/feed/": [
+  "https://globaltoynews.com/?p=66473",
   "https://globaltoynews.com/?p=66462",
   "https://globaltoynews.com/?p=66448",
   "https://globaltoynews.com/?p=66441",
@@ -956,6 +967,7 @@
   "https://kyotojournal.org/?p=74045"
  ],
  "https://denimhunters.com/feed/": [
+  "https://denimhunters.com/?p=136051",
   "https://denimhunters.com/?p=134900",
   "https://denimhunters.com/?p=135985",
   "https://denimhunters.com/?p=134946",
@@ -973,6 +985,7 @@
   "https://denimhunters.com/?p=131702"
  ],
  "https://www.ceramicsnow.org/feed/": [
+  "https://www.ceramicsnow.org/?p=48158",
   "https://www.ceramicsnow.org/?p=48142",
   "https://www.ceramicsnow.org/?p=48111",
   "https://www.ceramicsnow.org/?p=48085",
@@ -1141,6 +1154,8 @@
   "https://www.penny-arcade.com/news/post/2026/11/16/son-of-lar"
  ],
  "https://www.gamedeveloper.com/rss.xml": [
+  "https://www.gamedeveloper.com/business/007-first-light-reaches-over-5-million-copies-sold",
+  "https://www.gamedeveloper.com/business/opinion-why-it-s-hard-to-estimate-the-budget-of-grand-theft-auto-vi",
   "https://www.gamedeveloper.com/business/power-rangers-battle-for-the-grid-developer-nway-shutting-down",
   "https://www.gamedeveloper.com/console/nintendo-appears-to-update-eshop-guidelines-to-bar-extremely-low-effort-games",
   "https://www.gamedeveloper.com/business/multiple-devs-call-for-free-palestine-at-game-awards-bucking-years-long-trend",
@@ -1362,6 +1377,7 @@
   "https://www.magicspoiler.com/?p=104849"
  ],
  "https://xkcd.com/atom.xml": [
+  "https://xkcd.com/3337/",
   "https://xkcd.com/3336/",
   "b02a5aa86fddfef9290fff74dff5df8e7b7e642c",
   "https://xkcd.com/3335/",
@@ -1389,6 +1405,9 @@
   "https://www.popsci.com/?p=796447"
  ],
  "https://www.popsci.com/category/science/feed/": [
+  "https://www.popsci.com/?p=799848",
+  "https://www.popsci.com/?p=798709",
+  "https://www.popsci.com/?p=799718",
   "https://www.popsci.com/?p=799577",
   "https://www.popsci.com/?p=799678",
   "https://www.popsci.com/?p=799613",
@@ -1469,6 +1488,10 @@
   "tag:github.com,2008:Repository/937253475/v2.1.328"
  ],
  "https://claude.com/resources/articles/rss.xml": [
+  "https://claude.com/resources/articles/introducing-reseller-program",
+  "https://claude.com/resources/articles/make-widgets",
+  "https://claude.com/resources/articles/auto-model-router",
+  "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
   "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
   "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
   "https://claude.com/resources/articles/async-tools",
@@ -1586,6 +1609,7 @@
   "https://lucumr.pocoo.org/2026/9/5/latent-powers/"
  ],
  "https://hnrss.org/newest?points=1000": [
+  "https://news.ycombinator.com/item?id=50895017",
   "https://news.ycombinator.com/item?id=50889013",
   "https://news.ycombinator.com/item?id=50888574",
   "https://news.ycombinator.com/item?id=50854703",
@@ -1643,6 +1667,7 @@
   "https://www.quantamagazine.org/?p=169527"
  ],
  "https://feeds.arstechnica.com/arstechnica/science": [
+  "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
   "https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/",
   "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
   "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
@@ -1678,6 +1703,7 @@
   "https://arstechnica.com/space/2026/11/rocket-report-a-weekend-of-ups-and-downs-stoke-celebrates-engine-milestone/"
  ],
  "https://spectrum.ieee.org/feeds/feed.rss": [
+  "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
   "https://spectrum.ieee.org/tryengineering-at-20",
   "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
   "https://spectrum.ieee.org/human-vs-machine-rights",
@@ -1716,6 +1742,9 @@
   "https://spectrum.ieee.org/2d-hbn-qubit"
  ],
  "https://www.sciencedaily.com/rss/matter_energy/materials_science.xml": [
+  "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
+  "https://www.sciencedaily.com/releases/2026/12/261211205701.htm",
+  "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
   "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
   "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
   "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
@@ -1884,6 +1913,11 @@
   "55ac34e4e4b0170ef54be632:55ac3907e4b03d1c8c9deff1:69949856d3302d5668e7e2d6"
  ],
  "https://feeds.kottke.org/main": [
+  "tag:kottke.org,2026-12-15:50163",
+  "tag:kottke.org,2026-12-15:50165",
+  "tag:kottke.org,2026-12-14:50166",
+  "tag:kottke.org,2026-12-14:50164",
+  "tag:kottke.org,2026-12-14:50162",
   "tag:kottke.org,2026-12-14:50159",
   "tag:kottke.org,2026-12-14:50096",
   "tag:kottke.org,2026-12-14:50160",
@@ -1998,6 +2032,7 @@
   "tag:kottke.org,2026-11-24:50045"
  ],
  "https://thekidshouldseethis.com/feed": [
+  "https://thekidshouldseethis.com/?p=167817",
   "https://thekidshouldseethis.com/?p=167784",
   "https://thekidshouldseethis.com/?p=167747",
   "https://thekidshouldseethis.com/?p=167258",
@@ -2120,6 +2155,7 @@
   "https://publicdomainreview.org/blog/2025/09/now-and-then-5"
  ],
  "https://www.smbc-comics.com/comic/rss": [
+  "https://www.smbc-comics.com/comic/aaa-2",
   "https://www.smbc-comics.com/comic/solved-2",
   "https://www.smbc-comics.com/comic/clearing",
   "https://www.smbc-comics.com/comic/language-7",
@@ -2151,6 +2187,7 @@
   "https://www.smbc-comics.com/comic/cats-2"
  ],
  "https://www.atlasobscura.com/feeds/latest": [
+  "https://www.atlasobscura.com/places/wapping-wharf-round-floor-mosaics",
   "https://www.atlasobscura.com/places/a-seance-with-victor",
   "https://www.atlasobscura.com/places/fjellet-p-hus-fjellet-parking-house-or-fjellet-parking-tunnel",
   "https://www.atlasobscura.com/places/physicians-gallery",
@@ -2243,5 +2280,5 @@
   "https://poorlydrawnlines.com/?p=258465",
   "https://poorlydrawnlines.com/?p=258461"
  ],
- "_last_daily_post": "2026-12-14"
+ "_last_daily_post": "2026-12-15"
 }
