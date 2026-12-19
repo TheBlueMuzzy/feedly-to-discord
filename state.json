@@ -1,5 +1,6 @@
 {
  "https://www.thisiscolossal.com/feed/": [
+  "https://www.thisiscolossal.com/?p=480370",
   "https://www.thisiscolossal.com/?p=480207",
   "https://www.thisiscolossal.com/?p=480345",
   "https://www.thisiscolossal.com/?p=480330",
@@ -110,6 +111,8 @@
   "https://blog.lostartpress.com/?p=70846"
  ],
  "https://www.popularwoodworking.com/feed/": [
+  "https://www.popularwoodworking.com/?p=699602",
+  "https://www.popularwoodworking.com/?p=699677",
   "https://www.popularwoodworking.com/?p=632855",
   "http://dem.popularwoodworking.com/techniques/8-tips-for-milling-rough-lumber",
   "https://www.popularwoodworking.com/?p=647888",
@@ -187,6 +190,8 @@
   "00023a78-0000-0000-0000-000000000000"
  ],
  "https://makezine.com/feed/": [
+  "https://makezine.com/?p=580535",
+  "https://makezine.com/?p=580556",
   "https://makezine.com/?p=580425",
   "https://makezine.com/?p=580353",
   "https://makezine.com/?p=580513",
@@ -573,6 +578,7 @@
   "https://austinkleon.com/?p=40330"
  ],
  "https://muddycolors.com/feed/": [
+  "https://muddycolors.com/?p=85363",
   "https://muddycolors.com/?p=85369",
   "https://muddycolors.com/?p=85356",
   "https://muddycolors.com/?p=85348",
@@ -592,6 +598,7 @@
   "https://muddycolors.com/?p=85001"
  ],
  "https://linesandcolors.com/feed/": [
+  "https://linesandcolors.com/?p=18114",
   "https://linesandcolors.com/?p=18104",
   "https://linesandcolors.com/?p=18099",
   "https://linesandcolors.com/?p=18095",
@@ -834,6 +841,7 @@
   "https://globaltoynews.com/?p=65918"
  ],
  "https://www.museumofplay.org/feed/": [
+  "https://www.museumofplay.org/?p=32143",
   "https://www.museumofplay.org/?p=32092",
   "https://www.museumofplay.org/?p=31943",
   "https://www.museumofplay.org/?p=31978",
@@ -961,6 +969,7 @@
   "https://karakuri.gr.jp/?p=3621"
  ],
  "https://www.nippon.com/list/feed/rss_en": [
+  "https://www.nippon.com/en/articles/-/59113",
   "https://www.nippon.com/en/articles/-/58671",
   "https://www.nippon.com/en/articles/-/58275",
   "https://www.nippon.com/en/articles/-/58862",
@@ -1214,6 +1223,8 @@
   "https://www.penny-arcade.com/news/post/2026/11/16/son-of-lar"
  ],
  "https://www.gamedeveloper.com/rss.xml": [
+  "https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm",
+  "https://www.gamedeveloper.com/business/sony-ceo-says-the-company-is-not-rushing-to-next-generation",
   "https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance",
   "https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report",
   "https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company",
@@ -1328,6 +1339,7 @@
   "https://indiegamesplus.com/?p=53749"
  ],
  "https://www.gamefile.news/feed": [
+  "https://www.gamefile.news/p/a-mobile-gaming-slump-all-but-cancelled",
   "https://www.gamefile.news/p/game-file-three-years-in",
   "https://www.gamefile.news/p/grand-theft-auto-changing-rivals",
   "https://www.gamefile.news/p/grand-theft-auto-vi-wins-eight-of",
@@ -1456,6 +1468,7 @@
   "https://www.magicspoiler.com/?p=104849"
  ],
  "https://xkcd.com/atom.xml": [
+  "https://xkcd.com/3339/",
   "https://xkcd.com/3338/",
   "https://xkcd.com/3337/",
   "https://xkcd.com/3336/",
@@ -1488,6 +1501,9 @@
   "https://www.popsci.com/?p=796447"
  ],
  "https://www.popsci.com/category/science/feed/": [
+  "https://www.popsci.com/?p=800622",
+  "https://www.popsci.com/?p=800583",
+  "https://www.popsci.com/?p=800420",
   "https://www.popsci.com/?p=800483",
   "https://www.popsci.com/?p=800423",
   "https://www.popsci.com/?p=800373",
@@ -1558,6 +1574,7 @@
   "https://www.popsci.com/?p=797803"
  ],
  "https://www.popsci.com/category/engineering/feed/": [
+  "https://www.popsci.com/?p=800583",
   "https://www.popsci.com/?p=800269",
   "https://www.popsci.com/?p=799487",
   "https://www.popsci.com/?p=799299",
@@ -1572,6 +1589,7 @@
   "https://www.popsci.com/?p=796714"
  ],
  "https://github.com/anthropics/claude-code/releases.atom": [
+  "tag:github.com,2008:Repository/937253475/v2.1.353",
   "tag:github.com,2008:Repository/937253475/v2.1.352",
   "tag:github.com,2008:Repository/937253475/v2.1.351",
   "tag:github.com,2008:Repository/937253475/v2.1.350",
@@ -1595,6 +1613,9 @@
   "tag:github.com,2008:Repository/937253475/v2.1.328"
  ],
  "https://claude.com/resources/articles/rss.xml": [
+  "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+  "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+  "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
   "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
   "https://claude.com/resources/articles/how-teams-evaluate-new-models",
   "https://claude.com/resources/articles/how-t-mobile-uses-claude",
@@ -1726,6 +1747,8 @@
   "https://lucumr.pocoo.org/2026/9/5/latent-powers/"
  ],
  "https://hnrss.org/newest?points=1000": [
+  "https://news.ycombinator.com/item?id=50955002",
+  "https://news.ycombinator.com/item?id=50951237",
   "https://news.ycombinator.com/item?id=50940325",
   "https://news.ycombinator.com/item?id=50936753",
   "https://news.ycombinator.com/item?id=50936183",
@@ -1798,6 +1821,8 @@
   "https://www.quantamagazine.org/?p=169527"
  ],
  "https://feeds.arstechnica.com/arstechnica/science": [
+  "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+  "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
   "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
   "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
   "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
@@ -1839,6 +1864,7 @@
   "https://arstechnica.com/space/2026/11/rocket-report-a-weekend-of-ups-and-downs-stoke-celebrates-engine-milestone/"
  ],
  "https://spectrum.ieee.org/feeds/feed.rss": [
+  "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
   "https://spectrum.ieee.org/tonga-offshore-geothermal",
   "https://spectrum.ieee.org/2026-ieee-future-tech-explorers",
   "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
@@ -1961,6 +1987,9 @@
   "https://www.sciencedaily.com/releases/2026/10/261013015758.htm"
  ],
  "https://apod.com/feed.rss": [
+  "https://apod.nasa.gov/apod/ap261219.html",
+  "https://apod.nasa.gov/apod/ap261218.html",
+  "https://apod.nasa.gov/apod/ap261217.html",
   "https://apod.nasa.gov/apod/ap261216.html",
   "https://apod.nasa.gov/apod/ap261215.html",
   "https://apod.nasa.gov/apod/ap261214.html",
@@ -2057,6 +2086,11 @@
   "55ac34e4e4b0170ef54be632:55ac3907e4b03d1c8c9deff1:69949856d3302d5668e7e2d6"
  ],
  "https://feeds.kottke.org/main": [
+  "tag:kottke.org,2026-12-18:50196",
+  "tag:kottke.org,2026-12-18:50199",
+  "tag:kottke.org,2026-12-18:50197",
+  "tag:kottke.org,2026-12-18:50195",
+  "tag:kottke.org,2026-12-18:50192",
   "tag:kottke.org,2026-12-18:50158",
   "tag:kottke.org,2026-12-18:50194",
   "tag:kottke.org,2026-12-18:50189",
@@ -2362,6 +2396,8 @@
   "https://www.smbc-comics.com/comic/cats-2"
  ],
  "https://www.atlasobscura.com/feeds/latest": [
+  "https://www.atlasobscura.com/articles/the-top-10-foods-of-2026",
+  "https://www.atlasobscura.com/places/fort-de-chartres",
   "https://www.atlasobscura.com/places/the-old-brick",
   "https://www.atlasobscura.com/places/brunnslockspoesi",
   "https://www.atlasobscura.com/places/pearl-s-buck-national-historic-landmark",
@@ -2478,5 +2514,5 @@
   "https://poorlydrawnlines.com/?p=258465",
   "https://poorlydrawnlines.com/?p=258461"
  ],
- "_last_daily_post": "2026-12-18"
+ "_last_daily_post": "2026-12-19"
 }
