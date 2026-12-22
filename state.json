@@ -1,5 +1,7 @@
 {
  "https://www.thisiscolossal.com/feed/": [
+  "https://www.thisiscolossal.com/?p=480433",
+  "https://www.thisiscolossal.com/?p=480424",
   "https://www.thisiscolossal.com/?p=480403",
   "https://www.thisiscolossal.com/?p=480389",
   "https://www.thisiscolossal.com/?p=480370",
@@ -71,6 +73,7 @@
   "https://www.ideou.com/blogs/inspiration/how-to-invest-in-ai-for-your-business"
  ],
  "https://www.finewoodworking.com/feed": [
+  "https://www.finewoodworking.com/?p=476542",
   "https://www.finewoodworking.com/?p=477128",
   "https://www.finewoodworking.com/?p=477231",
   "https://www.finewoodworking.com/?p=476508",
@@ -118,6 +121,7 @@
   "https://blog.lostartpress.com/?p=70846"
  ],
  "https://www.popularwoodworking.com/feed/": [
+  "https://www.popularwoodworking.com/?p=579478",
   "https://www.popularwoodworking.com/?p=699670",
   "https://www.popularwoodworking.com/?p=699694",
   "https://www.popularwoodworking.com/?p=699602",
@@ -152,6 +156,8 @@
   "https://www.popularwoodworking.com/?p=699376"
  ],
  "https://www.core77.com/blog/rss.xml": [
+  "00023c02-0000-0000-0000-000000000000",
+  "00023c01-0000-0000-0000-000000000000",
   "00023bf8-0000-0000-0000-000000000000",
   "00023bf7-0000-0000-0000-000000000000",
   "00023bf6-0000-0000-0000-000000000000",
@@ -221,6 +227,7 @@
   "https://makezine.com/?p=579994"
  ],
  "https://spoon-tamago.com/feed/": [
+  "https://spoon-tamago.com/?p=59156",
   "https://spoon-tamago.com/?p=59148",
   "https://spoon-tamago.com/?p=59130",
   "https://spoon-tamago.com/?p=59117",
@@ -611,6 +618,7 @@
   "https://muddycolors.com/?p=85001"
  ],
  "https://linesandcolors.com/feed/": [
+  "https://linesandcolors.com/?p=18137",
   "https://linesandcolors.com/?p=18121",
   "https://linesandcolors.com/?p=18114",
   "https://linesandcolors.com/?p=18104",
@@ -775,6 +783,10 @@
   "https://toybook.com/?p=649436"
  ],
  "https://www.mojo-nation.com/feed/": [
+  "https://www.mojo-nation.com/?p=110633",
+  "https://www.mojo-nation.com/?p=110622",
+  "https://www.mojo-nation.com/?p=110618",
+  "https://www.mojo-nation.com/?p=110613",
   "https://www.mojo-nation.com/?p=110604",
   "https://www.mojo-nation.com/?p=110596",
   "https://www.mojo-nation.com/?p=110588",
@@ -805,6 +817,9 @@
   "https://www.mojo-nation.com/?p=110366"
  ],
  "https://globaltoynews.com/feed/": [
+  "https://globaltoynews.com/?p=66583",
+  "https://globaltoynews.com/?p=66573",
+  "https://globaltoynews.com/?p=66567",
   "https://globaltoynews.com/?p=66529",
   "https://globaltoynews.com/?p=66558",
   "https://globaltoynews.com/?p=66534",
@@ -989,6 +1004,7 @@
   "https://karakuri.gr.jp/?p=3621"
  ],
  "https://www.nippon.com/list/feed/rss_en": [
+  "https://www.nippon.com/en/articles/-/59110",
   "https://www.nippon.com/en/articles/-/59085",
   "https://www.nippon.com/en/articles/-/59039",
   "https://www.nippon.com/en/articles/-/59113",
@@ -1057,6 +1073,7 @@
   "https://kyotojournal.org/?p=74045"
  ],
  "https://denimhunters.com/feed/": [
+  "https://denimhunters.com/?p=136083",
   "https://denimhunters.com/?p=136334",
   "https://denimhunters.com/?p=135893",
   "https://denimhunters.com/?p=136051",
@@ -1330,6 +1347,7 @@
   "https://www.gamedeveloper.com/business/take-two-financials-are-steady-while-the-ceo-claims-that-grand-theft-auto-vi-pre-orders-are-exceeding-expectations"
  ],
  "https://itch.io/feed/featured.xml": [
+  "https://noelcody.itch.io/prism-planet",
   "https://wavey-games.itch.io/gregor",
   "https://hauntedps1.itch.io/madvent6",
   "https://mors-games.itch.io/midas-crutch",
@@ -1393,6 +1411,7 @@
   "https://www.gamefile.news/p/control-resonant-art-galleries"
  ],
  "https://spacebiff.com/feed/": [
+  "http://spacebiff.com/?p=37225",
   "http://spacebiff.com/?p=37200",
   "http://spacebiff.com/?p=37179",
   "http://spacebiff.com/?p=37106",
@@ -1529,6 +1548,10 @@
   "https://www.popsci.com/?p=796447"
  ],
  "https://www.popsci.com/category/science/feed/": [
+  "https://www.popsci.com/?p=801234",
+  "https://www.popsci.com/?p=799670",
+  "https://www.popsci.com/?p=801053",
+  "https://www.popsci.com/?p=800929",
   "https://www.popsci.com/?p=800932",
   "https://www.popsci.com/?p=800859",
   "https://www.popsci.com/?p=799533",
@@ -1608,6 +1631,7 @@
   "https://www.popsci.com/?p=797803"
  ],
  "https://www.popsci.com/category/engineering/feed/": [
+  "https://www.popsci.com/?p=801001",
   "https://www.popsci.com/?p=800583",
   "https://www.popsci.com/?p=800269",
   "https://www.popsci.com/?p=799487",
@@ -1623,6 +1647,8 @@
   "https://www.popsci.com/?p=796714"
  ],
  "https://github.com/anthropics/claude-code/releases.atom": [
+  "tag:github.com,2008:Repository/937253475/v2.1.355",
+  "tag:github.com,2008:Repository/937253475/v2.1.354",
   "tag:github.com,2008:Repository/937253475/v2.1.353",
   "tag:github.com,2008:Repository/937253475/v2.1.352",
   "tag:github.com,2008:Repository/937253475/v2.1.351",
@@ -1647,6 +1673,7 @@
   "tag:github.com,2008:Repository/937253475/v2.1.328"
  ],
  "https://claude.com/resources/articles/rss.xml": [
+  "https://claude.com/resources/articles/claude-3d-builds",
   "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
   "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
   "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
@@ -1725,6 +1752,7 @@
   "https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides"
  ],
  "https://simonwillison.net/atom/entries/": [
+  "https://simonwillison.net/2026/Dec/21/claude-5-6/",
   "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
   "https://simonwillison.net/2026/Dec/9/dbshare-town/",
   "https://simonwillison.net/2026/Dec/7/transcribe-2/",
@@ -1745,6 +1773,7 @@
   "https://simonwillison.net/2026/Oct/3/default-hard-budget-caps/"
  ],
  "https://www.oneusefulthing.org/feed": [
+  "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
   "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
   "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
   "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts",
@@ -1781,6 +1810,11 @@
   "https://lucumr.pocoo.org/2026/9/5/latent-powers/"
  ],
  "https://hnrss.org/newest?points=1000": [
+  "https://news.ycombinator.com/item?id=51002983",
+  "https://news.ycombinator.com/item?id=51002442",
+  "https://news.ycombinator.com/item?id=51000839",
+  "https://news.ycombinator.com/item?id=50999227",
+  "https://news.ycombinator.com/item?id=50995718",
   "https://news.ycombinator.com/item?id=50988103",
   "https://news.ycombinator.com/item?id=50983207",
   "https://news.ycombinator.com/item?id=50976255",
@@ -1908,6 +1942,8 @@
   "https://arstechnica.com/space/2026/11/rocket-report-a-weekend-of-ups-and-downs-stoke-celebrates-engine-milestone/"
  ],
  "https://spectrum.ieee.org/feeds/feed.rss": [
+  "https://spectrum.ieee.org/recurrent-neural-network",
+  "https://spectrum.ieee.org/career",
   "https://spectrum.ieee.org/chinese-memory-industry",
   "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
   "https://spectrum.ieee.org/california-deepfake-law",
@@ -2039,6 +2075,7 @@
   "https://www.sciencedaily.com/releases/2026/10/261013015758.htm"
  ],
  "https://apod.com/feed.rss": [
+  "https://apod.nasa.gov/apod/ap261222.html",
   "https://apod.nasa.gov/apod/ap261221.html",
   "https://apod.nasa.gov/apod/ap261220.html",
   "https://apod.nasa.gov/apod/ap261219.html",
@@ -2140,6 +2177,11 @@
   "55ac34e4e4b0170ef54be632:55ac3907e4b03d1c8c9deff1:69949856d3302d5668e7e2d6"
  ],
  "https://feeds.kottke.org/main": [
+  "tag:kottke.org,2026-12-22:50205",
+  "tag:kottke.org,2026-12-21:50200",
+  "tag:kottke.org,2026-12-21:50177",
+  "tag:kottke.org,2026-12-21:50203",
+  "tag:kottke.org,2025-12-09:47985",
   "tag:kottke.org,2026-12-21:50204",
   "tag:kottke.org,2026-12-21:50193",
   "tag:kottke.org,2026-12-21:50198",
@@ -2421,6 +2463,7 @@
   "https://publicdomainreview.org/blog/2025/09/now-and-then-5"
  ],
  "https://www.smbc-comics.com/comic/rss": [
+  "https://www.smbc-comics.com/comic/rex",
   "https://www.smbc-comics.com/comic/math-6",
   "https://www.smbc-comics.com/comic/fact",
   "https://www.smbc-comics.com/comic/below-2",
@@ -2459,6 +2502,10 @@
   "https://www.smbc-comics.com/comic/cats-2"
  ],
  "https://www.atlasobscura.com/feeds/latest": [
+  "https://www.atlasobscura.com/places/lang-song-seminary",
+  "https://www.atlasobscura.com/articles/st-francis-relic-tour-across-america",
+  "https://www.atlasobscura.com/places/ky-co-beach",
+  "https://www.atlasobscura.com/places/vertice",
   "https://www.atlasobscura.com/places/corning-whistle",
   "https://www.atlasobscura.com/places/little-sally",
   "https://www.atlasobscura.com/articles/the-top-10-foods-of-2026",
@@ -2579,5 +2626,5 @@
   "https://poorlydrawnlines.com/?p=258465",
   "https://poorlydrawnlines.com/?p=258461"
  ],
- "_last_daily_post": "2026-12-21"
+ "_last_daily_post": "2026-12-22"
 }
