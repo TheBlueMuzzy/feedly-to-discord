@@ -108,6 +108,7 @@
   "https://www.finewoodworking.com/?p=475213"
  ],
  "https://blog.lostartpress.com/feed/": [
+  "https://blog.lostartpress.com/?p=71121",
   "https://blog.lostartpress.com/?p=71099",
   "https://blog.lostartpress.com/?p=71049",
   "https://blog.lostartpress.com/?p=71043",
@@ -614,6 +615,7 @@
   "https://austinkleon.com/?p=40330"
  ],
  "https://muddycolors.com/feed/": [
+  "https://muddycolors.com/?p=85426",
   "https://muddycolors.com/?p=85430",
   "https://muddycolors.com/?p=85420",
   "https://muddycolors.com/?p=85363",
@@ -636,6 +638,8 @@
   "https://muddycolors.com/?p=85001"
  ],
  "https://linesandcolors.com/feed/": [
+  "https://linesandcolors.com/?p=18144",
+  "https://linesandcolors.com/?p=18140",
   "https://linesandcolors.com/?p=18137",
   "https://linesandcolors.com/?p=18121",
   "https://linesandcolors.com/?p=18114",
@@ -1039,6 +1043,7 @@
   "https://karakuri.gr.jp/?p=3621"
  ],
  "https://www.nippon.com/list/feed/rss_en": [
+  "https://www.nippon.com/en/articles/-/57946",
   "https://www.nippon.com/en/articles/-/58693",
   "https://www.nippon.com/en/articles/-/58292",
   "https://www.nippon.com/en/articles/-/59022",
@@ -1459,6 +1464,7 @@
   "https://www.gamefile.news/p/control-resonant-art-galleries"
  ],
  "https://spacebiff.com/feed/": [
+  "http://spacebiff.com/?p=37325",
   "http://spacebiff.com/?p=37303",
   "http://spacebiff.com/?p=37225",
   "http://spacebiff.com/?p=37200",
@@ -1581,6 +1587,7 @@
   "https://xkcd.com/3330/"
  ],
  "https://www.popsci.com/category/space/feed/": [
+  "https://www.popsci.com/?p=800890",
   "https://www.popsci.com/?p=801657",
   "https://www.popsci.com/?p=801544",
   "https://www.popsci.com/?p=801416",
@@ -1605,6 +1612,8 @@
   "https://www.popsci.com/?p=796447"
  ],
  "https://www.popsci.com/category/science/feed/": [
+  "https://www.popsci.com/?p=800173",
+  "https://www.popsci.com/?p=800890",
   "https://www.popsci.com/?p=801267",
   "https://www.popsci.com/?p=799957",
   "https://www.popsci.com/?p=801626",
@@ -1889,6 +1898,7 @@
   "https://lucumr.pocoo.org/2026/9/5/latent-powers/"
  ],
  "https://hnrss.org/newest?points=1000": [
+  "https://news.ycombinator.com/item?id=51052051",
   "https://news.ycombinator.com/item?id=51046440",
   "https://news.ycombinator.com/item?id=51039205",
   "https://news.ycombinator.com/item?id=51036170",
@@ -2040,6 +2050,7 @@
   "https://arstechnica.com/space/2026/11/rocket-report-a-weekend-of-ups-and-downs-stoke-celebrates-engine-milestone/"
  ],
  "https://spectrum.ieee.org/feeds/feed.rss": [
+  "https://spectrum.ieee.org/ieee-150-years-telephone",
   "https://spectrum.ieee.org/wheeled-humanoid-robot",
   "https://spectrum.ieee.org/guarding-from-solar-storms",
   "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
@@ -2090,6 +2101,7 @@
   "https://spectrum.ieee.org/2d-hbn-qubit"
  ],
  "https://www.sciencedaily.com/rss/matter_energy/materials_science.xml": [
+  "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
   "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
   "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
   "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
@@ -2760,5 +2772,5 @@
   "https://poorlydrawnlines.com/?p=258465",
   "https://poorlydrawnlines.com/?p=258461"
  ],
- "_last_daily_post": "2026-12-25"
+ "_last_daily_post": "2026-12-26"
 }
