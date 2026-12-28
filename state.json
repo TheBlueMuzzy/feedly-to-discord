@@ -131,6 +131,7 @@
   "https://blog.lostartpress.com/?p=70846"
  ],
  "https://www.popularwoodworking.com/feed/": [
+  "http://www.popularwoodworking.com/?p=111067",
   "https://www.popularwoodworking.com/?p=699791",
   "http://www.popularwoodworking.com/uncategorized/a_better_way_to_sharpen_scrapers",
   "http://www.popularwoodworking.com/?p=105631",
@@ -169,6 +170,8 @@
   "https://www.popularwoodworking.com/?p=699376"
  ],
  "https://www.core77.com/blog/rss.xml": [
+  "00023c0a-0000-0000-0000-000000000000",
+  "00023c08-0000-0000-0000-000000000000",
   "00023c04-0000-0000-0000-000000000000",
   "00023c03-0000-0000-0000-000000000000",
   "00023c02-0000-0000-0000-000000000000",
@@ -222,6 +225,7 @@
   "00023a78-0000-0000-0000-000000000000"
  ],
  "https://makezine.com/feed/": [
+  "https://makezine.com/?p=580679",
   "https://makezine.com/?post_type=projects&p=580655",
   "https://makezine.com/?p=580635",
   "https://makezine.com/?post_type=projects&p=580597",
@@ -245,6 +249,7 @@
   "https://makezine.com/?p=579994"
  ],
  "https://spoon-tamago.com/feed/": [
+  "https://spoon-tamago.com/?p=59235",
   "https://spoon-tamago.com/?p=59210",
   "https://spoon-tamago.com/?p=59156",
   "https://spoon-tamago.com/?p=59148",
@@ -719,6 +724,7 @@
   "https://theaoi.com/2025/09/17/spotlight-interviews-wia2025-winners-2/"
  ],
  "https://www.booooooom.com/feed/": [
+  "https://www.booooooom.com/?p=554612",
   "https://www.booooooom.com/?p=557286",
   "https://www.booooooom.com/?p=557637",
   "https://www.booooooom.com/?p=553863",
@@ -798,6 +804,7 @@
   "https://toyworldmag.co.uk/?p=308002"
  ],
  "https://toybook.com/category/features/feed/": [
+  "https://toybook.com/?p=652326",
   "https://toybook.com/?p=652324",
   "https://toybook.com/?p=652315",
   "https://toybook.com/?p=652121",
@@ -912,6 +919,7 @@
   "https://globaltoynews.com/?p=65918"
  ],
  "https://www.museumofplay.org/feed/": [
+  "https://www.museumofplay.org/?p=32167",
   "https://www.museumofplay.org/?p=32143",
   "https://www.museumofplay.org/?p=32092",
   "https://www.museumofplay.org/?p=31943",
@@ -926,6 +934,8 @@
   "https://www.museumofplay.org/?p=31717"
  ],
  "https://toytales.ca/feed/": [
+  "https://toytales.ca/?p=62729",
+  "https://toytales.ca/?p=62916",
   "https://toytales.ca/?p=62389",
   "https://toytales.ca/?p=62724",
   "https://toytales.ca/?p=62881",
@@ -959,6 +969,7 @@
   "https://toytales.ca/?p=62443"
  ],
  "https://www.puzzlemad.co.uk/feeds/posts/default": [
+  "tag:blogger.com,1999:blog-3341941751324943000.post-6408381361551419816",
   "tag:blogger.com,1999:blog-3341941751324943000.post-3540984997061141143",
   "tag:blogger.com,1999:blog-3341941751324943000.post-6920385885153583506",
   "tag:blogger.com,1999:blog-3341941751324943000.post-4520548773903534235",
@@ -1049,6 +1060,7 @@
   "https://karakuri.gr.jp/?p=3621"
  ],
  "https://www.nippon.com/list/feed/rss_en": [
+  "https://www.nippon.com/en/articles/-/58770",
   "https://www.nippon.com/en/articles/-/59398",
   "https://www.nippon.com/en/articles/-/57946",
   "https://www.nippon.com/en/articles/-/58693",
@@ -1471,6 +1483,8 @@
   "https://www.gamefile.news/p/control-resonant-art-galleries"
  ],
  "https://spacebiff.com/feed/": [
+  "http://spacebiff.com/?p=37366",
+  "http://spacebiff.com/?p=37346",
   "http://spacebiff.com/?p=37325",
   "http://spacebiff.com/?p=37303",
   "http://spacebiff.com/?p=37225",
@@ -1619,6 +1633,8 @@
   "https://www.popsci.com/?p=796447"
  ],
  "https://www.popsci.com/category/science/feed/": [
+  "https://www.popsci.com/?p=800946",
+  "https://www.popsci.com/?p=801931",
   "https://www.popsci.com/?p=794660",
   "https://www.popsci.com/?p=800173",
   "https://www.popsci.com/?p=800890",
@@ -1718,6 +1734,7 @@
   "https://www.popsci.com/?p=797803"
  ],
  "https://www.popsci.com/category/engineering/feed/": [
+  "https://www.popsci.com/?p=801704",
   "https://www.popsci.com/?p=800873",
   "https://www.popsci.com/?p=801657",
   "https://www.popsci.com/?p=801648",
@@ -2013,6 +2030,9 @@
   "https://www.quantamagazine.org/?p=169527"
  ],
  "https://feeds.arstechnica.com/arstechnica/science": [
+  "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+  "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+  "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
   "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
   "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
   "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
@@ -2063,6 +2083,8 @@
   "https://arstechnica.com/space/2026/11/rocket-report-a-weekend-of-ups-and-downs-stoke-celebrates-engine-milestone/"
  ],
  "https://spectrum.ieee.org/feeds/feed.rss": [
+  "https://spectrum.ieee.org/neuromorphic-gadgets",
+  "https://spectrum.ieee.org/jetzero-blended-wing-body",
   "https://spectrum.ieee.org/analog-ai-chips",
   "https://spectrum.ieee.org/ieee-150-years-telephone",
   "https://spectrum.ieee.org/wheeled-humanoid-robot",
@@ -2115,6 +2137,9 @@
   "https://spectrum.ieee.org/2d-hbn-qubit"
  ],
  "https://www.sciencedaily.com/rss/matter_energy/materials_science.xml": [
+  "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+  "https://www.sciencedaily.com/releases/2026/12/261223070414.htm",
+  "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
   "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
   "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
   "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
@@ -2310,6 +2335,11 @@
   "55ac34e4e4b0170ef54be632:55ac3907e4b03d1c8c9deff1:69949856d3302d5668e7e2d6"
  ],
  "https://feeds.kottke.org/main": [
+  "tag:kottke.org,2026-12-28:50225",
+  "tag:kottke.org,2026-12-28:50227",
+  "tag:kottke.org,2026-12-28:50226",
+  "tag:kottke.org,2026-12-27:50224",
+  "tag:kottke.org,2026-12-27:50223",
   "tag:kottke.org,2026-12-27:50221",
   "tag:kottke.org,2026-12-24:50212",
   "tag:kottke.org,2026-12-24:50216",
@@ -2613,6 +2643,9 @@
   "https://publicdomainreview.org/blog/2025/09/now-and-then-5"
  ],
  "https://www.smbc-comics.com/comic/rss": [
+  "https://www.smbc-comics.com/comic/lean-in",
+  "https://www.smbc-comics.com/comic/unhappy",
+  "https://www.smbc-comics.com/comic/models",
   "https://www.smbc-comics.com/comic/pray-4",
   "https://www.smbc-comics.com/comic/fly",
   "https://www.smbc-comics.com/comic/mime-3",
@@ -2655,6 +2688,8 @@
   "https://www.smbc-comics.com/comic/cats-2"
  ],
  "https://www.atlasobscura.com/feeds/latest": [
+  "https://www.atlasobscura.com/places/silurian-mineral-springhouse",
+  "https://www.atlasobscura.com/places/four-tree-island",
   "https://www.atlasobscura.com/places/basilica-of-the-sacred-heart",
   "https://www.atlasobscura.com/places/the-cordero-coat-of-arms",
   "https://www.atlasobscura.com/places/revolution-tbilisi",
@@ -2790,5 +2825,5 @@
   "https://poorlydrawnlines.com/?p=258465",
   "https://poorlydrawnlines.com/?p=258461"
  ],
- "_last_daily_post": "2026-12-27"
+ "_last_daily_post": "2026-12-28"
 }
