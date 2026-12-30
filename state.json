@@ -1,5 +1,6 @@
 {
  "https://www.thisiscolossal.com/feed/": [
+  "https://www.thisiscolossal.com/?p=479872",
   "https://www.thisiscolossal.com/?p=480473",
   "https://www.thisiscolossal.com/?p=480505",
   "https://www.thisiscolossal.com/?p=480451",
@@ -109,6 +110,7 @@
   "https://www.finewoodworking.com/?p=475213"
  ],
  "https://blog.lostartpress.com/feed/": [
+  "https://blog.lostartpress.com/?p=71129",
   "https://blog.lostartpress.com/?p=71123",
   "https://blog.lostartpress.com/?p=71121",
   "https://blog.lostartpress.com/?p=71099",
@@ -172,6 +174,8 @@
   "https://www.popularwoodworking.com/?p=699376"
  ],
  "https://www.core77.com/blog/rss.xml": [
+  "00023c0c-0000-0000-0000-000000000000",
+  "00023c13-0000-0000-0000-000000000000",
   "00023c10-0000-0000-0000-000000000000",
   "00023c0e-0000-0000-0000-000000000000",
   "00023c0a-0000-0000-0000-000000000000",
@@ -229,6 +233,7 @@
   "00023a78-0000-0000-0000-000000000000"
  ],
  "https://makezine.com/feed/": [
+  "https://makezine.com/?p=580691",
   "https://makezine.com/?p=580679",
   "https://makezine.com/?post_type=projects&p=580655",
   "https://makezine.com/?p=580635",
@@ -253,6 +258,7 @@
   "https://makezine.com/?p=579994"
  ],
  "https://spoon-tamago.com/feed/": [
+  "https://spoon-tamago.com/?p=59222",
   "https://spoon-tamago.com/?p=59235",
   "https://spoon-tamago.com/?p=59210",
   "https://spoon-tamago.com/?p=59156",
@@ -649,6 +655,7 @@
   "https://muddycolors.com/?p=85001"
  ],
  "https://linesandcolors.com/feed/": [
+  "https://linesandcolors.com/?p=18147",
   "https://linesandcolors.com/?p=18144",
   "https://linesandcolors.com/?p=18140",
   "https://linesandcolors.com/?p=18137",
@@ -683,6 +690,7 @@
   "https://urbansketchers.org/?p=70512"
  ],
  "https://club.drawtogether.studio/feed": [
+  "https://club.drawtogether.studio/p/30-days-of-drawingand-embracing-our",
   "https://club.drawtogether.studio/p/30-days-is-almost-here",
   "https://club.drawtogether.studio/p/welcome-to-the-30-days-of-drawing",
   "https://club.drawtogether.studio/p/five-favorite-drawing-lessons-of",
@@ -809,6 +817,7 @@
   "https://toyworldmag.co.uk/?p=308002"
  ],
  "https://toybook.com/category/features/feed/": [
+  "https://toybook.com/?p=652332",
   "https://toybook.com/?p=652329",
   "https://toybook.com/?p=652326",
   "https://toybook.com/?p=652324",
@@ -1071,6 +1080,7 @@
   "https://karakuri.gr.jp/?p=3621"
  ],
  "https://www.nippon.com/list/feed/rss_en": [
+  "https://www.nippon.com/en/articles/-/59368",
   "https://www.nippon.com/en/articles/-/58960",
   "https://www.nippon.com/en/articles/-/58770",
   "https://www.nippon.com/en/articles/-/59398",
@@ -1341,6 +1351,7 @@
   "https://www.penny-arcade.com/news/post/2026/11/16/son-of-lar"
  ],
  "https://www.gamedeveloper.com/rss.xml": [
+  "https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up",
   "https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development",
   "https://www.gamedeveloper.com/mobile/gdc-side-quest-what-wordle-and-connections-taught-the-new-york-times-about-making-crossplay",
   "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements",
@@ -1444,6 +1455,7 @@
   "https://forwardinstinct.itch.io/keepsake-county"
  ],
  "https://indiegamesplus.com/feed/": [
+  "https://indiegamesplus.com/?p=53941",
   "https://indiegamesplus.com/?p=53932",
   "https://indiegamesplus.com/?p=53928",
   "https://indiegamesplus.com/?p=53914",
@@ -1497,6 +1509,7 @@
   "https://www.gamefile.news/p/control-resonant-art-galleries"
  ],
  "https://spacebiff.com/feed/": [
+  "http://spacebiff.com/?p=37406",
   "http://spacebiff.com/?p=37385",
   "http://spacebiff.com/?p=37366",
   "http://spacebiff.com/?p=37346",
@@ -1649,6 +1662,8 @@
   "https://www.popsci.com/?p=796447"
  ],
  "https://www.popsci.com/category/science/feed/": [
+  "https://www.popsci.com/?p=802067",
+  "https://www.popsci.com/?p=798706",
   "https://www.popsci.com/?p=802028",
   "https://www.popsci.com/?p=798479",
   "https://www.popsci.com/?p=801984",
@@ -1885,6 +1900,7 @@
   "https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides"
  ],
  "https://simonwillison.net/atom/entries/": [
+  "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
   "https://simonwillison.net/2026/Dec/21/claude-5-6/",
   "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
   "https://simonwillison.net/2026/Dec/9/dbshare-town/",
@@ -1944,6 +1960,9 @@
   "https://lucumr.pocoo.org/2026/9/5/latent-powers/"
  ],
  "https://hnrss.org/newest?points=1000": [
+  "https://news.ycombinator.com/item?id=51114459",
+  "https://news.ycombinator.com/item?id=51109070",
+  "https://news.ycombinator.com/item?id=51104011",
   "https://news.ycombinator.com/item?id=51097445",
   "https://news.ycombinator.com/item?id=51093851",
   "https://news.ycombinator.com/item?id=51093837",
@@ -2058,6 +2077,7 @@
   "https://www.quantamagazine.org/?p=169527"
  ],
  "https://feeds.arstechnica.com/arstechnica/science": [
+  "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
   "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
   "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
   "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
@@ -2114,6 +2134,9 @@
   "https://arstechnica.com/space/2026/11/rocket-report-a-weekend-of-ups-and-downs-stoke-celebrates-engine-milestone/"
  ],
  "https://spectrum.ieee.org/feeds/feed.rss": [
+  "https://spectrum.ieee.org/special-reports/top-tech-2027/",
+  "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
+  "https://spectrum.ieee.org/teen-mentors-stem-research",
   "https://spectrum.ieee.org/moon-radio-spectrum",
   "https://spectrum.ieee.org/neuromorphic-gadgets",
   "https://spectrum.ieee.org/jetzero-blended-wing-body",
@@ -2726,6 +2749,7 @@
   "https://www.smbc-comics.com/comic/cats-2"
  ],
  "https://www.atlasobscura.com/feeds/latest": [
+  "https://www.atlasobscura.com/places/fort-louis",
   "https://www.atlasobscura.com/places/topiary-man-of-pearl-alley",
   "https://www.atlasobscura.com/places/romney-manor",
   "https://www.atlasobscura.com/places/silurian-mineral-springhouse",
@@ -2865,5 +2889,5 @@
   "https://poorlydrawnlines.com/?p=258465",
   "https://poorlydrawnlines.com/?p=258461"
  ],
- "_last_daily_post": "2026-12-29"
+ "_last_daily_post": "2026-12-30"
 }
