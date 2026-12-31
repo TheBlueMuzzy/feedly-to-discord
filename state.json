@@ -134,6 +134,8 @@
   "https://blog.lostartpress.com/?p=70846"
  ],
  "https://www.popularwoodworking.com/feed/": [
+  "https://www.popularwoodworking.com/?p=699698",
+  "http://www.popularwoodworking.com/?p=114723",
   "https://www.popularwoodworking.com/?p=699777",
   "http://www.popularwoodworking.com/?p=111067",
   "https://www.popularwoodworking.com/?p=699791",
@@ -258,6 +260,7 @@
   "https://makezine.com/?p=579994"
  ],
  "https://spoon-tamago.com/feed/": [
+  "https://spoon-tamago.com/?p=59266",
   "https://spoon-tamago.com/?p=59222",
   "https://spoon-tamago.com/?p=59235",
   "https://spoon-tamago.com/?p=59210",
@@ -299,6 +302,7 @@
   "5e0fb1dba7837c0b98bee940:5f775bf5ac74b25f24b687f1:671ee88818f3fc427eb9c05a"
  ],
  "https://rss.buzzsprout.com/798845.rss": [
+  "Buzzsprout-20344341",
   "Buzzsprout-20286294",
   "Buzzsprout-20248304",
   "Buzzsprout-20213786",
@@ -871,6 +875,8 @@
   "https://www.mojo-nation.com/?p=110366"
  ],
  "https://globaltoynews.com/feed/": [
+  "https://globaltoynews.com/?p=66761",
+  "https://globaltoynews.com/?p=66751",
   "https://globaltoynews.com/?p=66741",
   "https://globaltoynews.com/?p=66724",
   "https://globaltoynews.com/?p=66714",
@@ -953,6 +959,8 @@
   "https://www.museumofplay.org/?p=31717"
  ],
  "https://toytales.ca/feed/": [
+  "https://toytales.ca/?p=64351",
+  "https://toytales.ca/?p=62938",
   "https://toytales.ca/?p=62887",
   "https://toytales.ca/?p=62729",
   "https://toytales.ca/?p=62916",
@@ -1020,6 +1028,7 @@
   "tag:blogger.com,1999:blog-3341941751324943000.post-6836751179054490260"
  ],
  "https://www.zenpuzzler.com/feeds/posts/default": [
+  "tag:blogger.com,1999:blog-6194683461018589909.post-3383444431573054083",
   "tag:blogger.com,1999:blog-6194683461018589909.post-3104738276526518445",
   "tag:blogger.com,1999:blog-6194683461018589909.post-2646691551993923155",
   "tag:blogger.com,1999:blog-6194683461018589909.post-4558741180134165974",
@@ -1050,6 +1059,7 @@
   "tag:blogger.com,1999:blog-6194683461018589909.post-4573343805559518422"
  ],
  "https://nextpiece.co.uk/posts/index.xml": [
+  "https://nextpiece.co.uk/posts/hitomagari/",
   "https://nextpiece.co.uk/posts/tools-of-the-trade/",
   "https://nextpiece.co.uk/posts/going-public/",
   "https://nextpiece.co.uk/posts/humble-beginnings/",
@@ -1080,6 +1090,7 @@
   "https://karakuri.gr.jp/?p=3621"
  ],
  "https://www.nippon.com/list/feed/rss_en": [
+  "https://www.nippon.com/en/articles/-/58704",
   "https://www.nippon.com/en/articles/-/59368",
   "https://www.nippon.com/en/articles/-/58960",
   "https://www.nippon.com/en/articles/-/58770",
@@ -1478,6 +1489,7 @@
   "https://indiegamesplus.com/?p=53749"
  ],
  "https://www.gamefile.news/feed": [
+  "https://www.gamefile.news/p/are-you-ditching-school-for-this",
   "https://www.gamefile.news/p/naughty-dog-vs-cat-settlement",
   "https://www.gamefile.news/p/sabers-ceo-on-kotor-remake-jurassic-park-survival-turok",
   "https://www.gamefile.news/p/sony-tariff-lawsuit-ruling-microsoft-update",
@@ -1509,6 +1521,7 @@
   "https://www.gamefile.news/p/control-resonant-art-galleries"
  ],
  "https://spacebiff.com/feed/": [
+  "http://spacebiff.com/?p=37448",
   "http://spacebiff.com/?p=37406",
   "http://spacebiff.com/?p=37385",
   "http://spacebiff.com/?p=37366",
@@ -1619,6 +1632,7 @@
   "https://www.magicspoiler.com/?p=104849"
  ],
  "https://xkcd.com/atom.xml": [
+  "https://xkcd.com/3344/",
   "https://xkcd.com/3343/",
   "https://xkcd.com/3342/",
   "https://xkcd.com/3341/",
@@ -1637,6 +1651,10 @@
   "https://xkcd.com/3330/"
  ],
  "https://www.popsci.com/category/space/feed/": [
+  "https://www.popsci.com/?p=802209",
+  "https://www.popsci.com/?p=800320",
+  "https://www.popsci.com/?p=802112",
+  "https://www.popsci.com/?p=801335",
   "https://www.popsci.com/?p=800890",
   "https://www.popsci.com/?p=801657",
   "https://www.popsci.com/?p=801544",
@@ -1662,6 +1680,12 @@
   "https://www.popsci.com/?p=796447"
  ],
  "https://www.popsci.com/category/science/feed/": [
+  "https://www.popsci.com/?p=802209",
+  "https://www.popsci.com/?p=800320",
+  "https://www.popsci.com/?p=800604",
+  "https://www.popsci.com/?p=802048",
+  "https://www.popsci.com/?p=802112",
+  "https://www.popsci.com/?p=801335",
   "https://www.popsci.com/?p=802067",
   "https://www.popsci.com/?p=798706",
   "https://www.popsci.com/?p=802028",
@@ -1960,6 +1984,12 @@
   "https://lucumr.pocoo.org/2026/9/5/latent-powers/"
  ],
  "https://hnrss.org/newest?points=1000": [
+  "https://news.ycombinator.com/item?id=51130170",
+  "https://news.ycombinator.com/item?id=51120999",
+  "https://news.ycombinator.com/item?id=51120884",
+  "https://news.ycombinator.com/item?id=51104148",
+  "https://news.ycombinator.com/item?id=51093501",
+  "https://news.ycombinator.com/item?id=51090202",
   "https://news.ycombinator.com/item?id=51114459",
   "https://news.ycombinator.com/item?id=51109070",
   "https://news.ycombinator.com/item?id=51104011",
@@ -2077,6 +2107,9 @@
   "https://www.quantamagazine.org/?p=169527"
  ],
  "https://feeds.arstechnica.com/arstechnica/science": [
+  "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+  "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+  "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
   "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
   "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
   "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
@@ -2134,6 +2167,8 @@
   "https://arstechnica.com/space/2026/11/rocket-report-a-weekend-of-ups-and-downs-stoke-celebrates-engine-milestone/"
  ],
  "https://spectrum.ieee.org/feeds/feed.rss": [
+  "https://spectrum.ieee.org/weird-times-in-tech",
+  "https://spectrum.ieee.org/engineering-milestones-in-2027",
   "https://spectrum.ieee.org/special-reports/top-tech-2027/",
   "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
   "https://spectrum.ieee.org/teen-mentors-stem-research",
@@ -2192,6 +2227,7 @@
   "https://spectrum.ieee.org/2d-hbn-qubit"
  ],
  "https://www.sciencedaily.com/rss/matter_energy/materials_science.xml": [
+  "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
   "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
   "https://www.sciencedaily.com/releases/2026/12/261223070414.htm",
   "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
@@ -2283,6 +2319,8 @@
   "https://www.sciencedaily.com/releases/2026/10/261013015758.htm"
  ],
  "https://apod.com/feed.rss": [
+  "https://apod.nasa.gov/apod/ap261231.html",
+  "https://apod.nasa.gov/apod/ap261230.html",
   "https://apod.nasa.gov/apod/ap261229.html",
   "https://apod.nasa.gov/apod/ap261228.html",
   "https://apod.nasa.gov/apod/ap261227.html",
@@ -2579,6 +2617,7 @@
   "tag:kottke.org,2026-11-24:50045"
  ],
  "https://thekidshouldseethis.com/feed": [
+  "https://thekidshouldseethis.com/?p=167908",
   "https://thekidshouldseethis.com/?p=167817",
   "https://thekidshouldseethis.com/?p=167784",
   "https://thekidshouldseethis.com/?p=167747",
@@ -2595,6 +2634,7 @@
   "https://thekidshouldseethis.com/?p=167459"
  ],
  "https://publicdomainreview.org/rss.xml": [
+  "https://publicdomainreview.org/blog/1970/01/public-domain-day-2027",
   "https://publicdomainreview.org/blog/2026/12/top-10-most-read-pieces-from-2026",
   "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world",
   "https://publicdomainreview.org/collection/alpine-architecture",
@@ -2703,6 +2743,8 @@
   "https://publicdomainreview.org/blog/2025/09/now-and-then-5"
  ],
  "https://www.smbc-comics.com/comic/rss": [
+  "https://www.smbc-comics.com/comic/hero",
+  "https://www.smbc-comics.com/comic/emotion-5",
   "https://www.smbc-comics.com/comic/words-words-words",
   "https://www.smbc-comics.com/comic/lean-in",
   "https://www.smbc-comics.com/comic/unhappy",
@@ -2749,6 +2791,18 @@
   "https://www.smbc-comics.com/comic/cats-2"
  ],
  "https://www.atlasobscura.com/feeds/latest": [
+  "https://www.atlasobscura.com/places/the-silo-house",
+  "https://www.atlasobscura.com/places/chigusa-records-listening-room-music-chronicle-yokohama",
+  "https://www.atlasobscura.com/places/salt-river-salt-deposits",
+  "https://www.atlasobscura.com/places/tandle-hill",
+  "https://www.atlasobscura.com/places/richard-harris-statue",
+  "https://www.atlasobscura.com/places/new-bolsover-model-village",
+  "https://www.atlasobscura.com/places/robert-rowleys-art-deco-tram-stops",
+  "https://www.atlasobscura.com/places/comfort-station-one",
+  "https://www.atlasobscura.com/places/don-garlits-museum-of-drag-racing",
+  "https://www.atlasobscura.com/places/celestial-ceiling-mural",
+  "https://www.atlasobscura.com/places/north-clear-creek-falls",
+  "https://www.atlasobscura.com/places/cocktails-and-screams",
   "https://www.atlasobscura.com/places/fort-louis",
   "https://www.atlasobscura.com/places/topiary-man-of-pearl-alley",
   "https://www.atlasobscura.com/places/romney-manor",
@@ -2889,5 +2943,5 @@
   "https://poorlydrawnlines.com/?p=258465",
   "https://poorlydrawnlines.com/?p=258461"
  ],
- "_last_daily_post": "2026-12-30"
+ "_last_daily_post": "2026-12-31"
 }
